@@ -258,8 +258,10 @@ built first with `macos_bt/build.sh` on a Mac. Both are validated with Blender.
 
 ## Support
 
-PilotNav is free. If it helps your work, you can support its development at
-[marcial3d.com](https://marcial3d.com). Questions and bug reports:
+PilotNav is free. If it helps your work, you can support its development with a
+donation through [PayPal](https://paypal.me/marcial3d) (or the **Sponsor**
+button on GitHub). More tools at [marcial3d.com](https://marcial3d.com).
+Questions and bug reports:
 pilotnav@marcial3d.com.
 
 ## License
@@ -380,6 +382,8 @@ PilotController 1.0.66 y 1.1.0 en Windows, y 1.1.0 en macOS.
 Proyecto comunitario independiente, sin relación con XPPen, Blender ni
 3Dconnexion. Licencia GPL-3.0 o posterior. © 2026 Marcial3D.
 
-**Apoyo:** PilotNav es gratis. Si te sirve, puedes apoyar su desarrollo en
-[marcial3d.com](https://marcial3d.com). Preguntas y reportes de errores:
+**Apoyo:** PilotNav es gratis. Si te sirve, puedes apoyar su desarrollo con una
+donación por [PayPal](https://paypal.me/marcial3d) (o el botón **Sponsor** en
+GitHub). Más herramientas en [marcial3d.com](https://marcial3d.com). Preguntas y
+reportes de errores:
 pilotnav@marcial3d.com.
