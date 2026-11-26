@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# Release zips go to GitHub Releases, not into the repository.
+dist/
+*.log
+.DS_Store

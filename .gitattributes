@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.whl binary
+# The signed macOS helper must stay byte for byte as built.
+pilotnav/macos/** binary

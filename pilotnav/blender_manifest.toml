@@ -1,0 +1,41 @@
+schema_version = "1.0.0"
+
+id = "pilotnav"
+version = "0.9.1"
+name = "PilotNav"
+tagline = "Smooth analog 3D navigation with the XPPen Pilot Pro joystick"
+maintainer = "Marcial3D <pilotnav@marcial3d.com>"
+website = "https://marcial3d.com"
+type = "add-on"
+tags = ["3D View", "User Interface"]
+
+blender_version_min = "4.2.0"
+
+# Read the Pilot Pro directly: hidapi for USB, Windows Runtime for Bluetooth
+# (typing_extensions is a winrt dependency that Blender 4.x's Python lacks).
+# macOS: Bluetooth goes through the helper app in macos/ (see pilot_mac_ble.py).
+platforms = ["windows-x64", "macos-x64", "macos-arm64"]
+wheels = [
+  "./wheels/hidapi-0.15.0-cp311-cp311-win_amd64.whl",
+  "./wheels/hidapi-0.15.0-cp313-cp313-win_amd64.whl",
+  "./wheels/hidapi-0.15.0-cp311-cp311-macosx_10_9_x86_64.whl",
+  "./wheels/hidapi-0.15.0-cp311-cp311-macosx_11_0_arm64.whl",
+  "./wheels/hidapi-0.15.0-cp313-cp313-macosx_10_13_x86_64.whl",
+  "./wheels/hidapi-0.15.0-cp313-cp313-macosx_11_0_arm64.whl",
+  "./wheels/typing_extensions-4.16.0-py3-none-any.whl",
+  "./wheels/winrt_runtime-4.1.0-cp311-cp311-win_amd64.whl",
+  "./wheels/winrt_runtime-4.1.0-cp313-cp313-win_amd64.whl",
+  "./wheels/winrt_windows_devices_bluetooth-4!10.0.28000.2957-py3-none-any.whl",
+  "./wheels/winrt_windows_devices_bluetooth_genericattributeprofile-4!10.0.28000.2957-py3-none-any.whl",
+  "./wheels/winrt_windows_devices_enumeration-4!10.0.28000.2957-py3-none-any.whl",
+  "./wheels/winrt_windows_devices_radios-4!10.0.28000.2957-py3-none-any.whl",
+  "./wheels/winrt_windows_foundation-4!10.0.28000.2957-py3-none-any.whl",
+  "./wheels/winrt_windows_foundation_collections-4!10.0.28000.2957-py3-none-any.whl",
+  "./wheels/winrt_windows_storage_streams-4!10.0.28000.2957-py3-none-any.whl",
+]
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Marcial3D"]
+
+[permissions]
+network = "Local UDP only: macOS Bluetooth helper, optional input"

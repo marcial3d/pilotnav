@@ -1,0 +1,1674 @@
+{
+    "currIndex": 0,
+    "macros": [
+        {
+            "actionType": 0,
+            "actions": null,
+            "macroName": "Macro01"
+        }
+    ],
+    "menuInfo": {
+        "fontSize": 2,
+        "opacity": 1,
+        "permanent": false,
+        "posMode": 1,
+        "themeStyle": 1
+    },
+    "menuMode": 1,
+    "orderID": 0,
+    "presetName": "Blender (PilotNav)",
+    "softwareBinding": "/Applications/Blender.app",
+    "systemVersion": 1,
+    "themes": [
+        {
+            "key": 23,
+            "keyMappings": [
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Shift"
+                        ]
+                    },
+                    "commandName": "Shift",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 0
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Control"
+                        ]
+                    },
+                    "commandName": "Ctrl",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 1
+                },
+                {
+                    "command": [
+                        {
+                            "actionType": 0,
+                            "command": {
+                                "actionAppends": [
+                                ],
+                                "actionType": 0,
+                                "actions": [
+                                    "Control",
+                                    "C|8:0"
+                                ]
+                            },
+                            "commandName": "Copy"
+                        },
+                        {
+                            "actionType": 0,
+                            "command": {
+                                "actionAppends": [
+                                ],
+                                "actionType": 0,
+                                "actions": [
+                                    "Shift",
+                                    "D|2:0"
+                                ]
+                            },
+                            "commandName": "Clone"
+                        },
+                        {
+                            "actionType": 0,
+                            "command": {
+                                "actionAppends": [
+                                ],
+                                "actionType": 0,
+                                "actions": [
+                                    "Option",
+                                    "D|2:0"
+                                ]
+                            },
+                            "commandName": "Clone Ref"
+                        },
+                        {
+                            "actionType": 0,
+                            "command": {
+                                "actionAppends": [
+                                ],
+                                "actionType": 0,
+                                "actions": [
+                                    "Control",
+                                    "V|9:0"
+                                ]
+                            },
+                            "commandName": "Paste"
+                        }
+                    ],
+                    "commandName": "Copy Clone",
+                    "commandName2": "",
+                    "commandType": 4,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 2
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Option"
+                        ]
+                    },
+                    "commandName": "Alt",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 3
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Num .|65:0"
+                        ]
+                    },
+                    "commandName": "Frame Selected",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 4
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "⌦|117:0"
+                        ]
+                    },
+                    "commandName": "Del",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 5
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Num /|75:0"
+                        ]
+                    },
+                    "commandName": "Isolate Selected",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 6
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Z|6:0"
+                        ]
+                    },
+                    "commandName": "Z",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 7
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "R|15:0"
+                        ]
+                    },
+                    "commandName": "Rotate",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 8
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Shift",
+                            "S|1:0"
+                        ]
+                    },
+                    "commandName": "Snap Pie",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 9
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "S|1:0"
+                        ]
+                    },
+                    "commandName": "Scale",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 10
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "G|5:0"
+                        ]
+                    },
+                    "commandName": "Move",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 11
+                },
+                {
+                    "command": null,
+                    "commandName": "Up",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 12
+                },
+                {
+                    "command": null,
+                    "commandName": "Upper right",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 13
+                },
+                {
+                    "command": null,
+                    "commandName": "Right",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 14
+                },
+                {
+                    "command": null,
+                    "commandName": "Lower right",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 15
+                },
+                {
+                    "command": null,
+                    "commandName": "Down",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 16
+                },
+                {
+                    "command": null,
+                    "commandName": "Lower left",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 17
+                },
+                {
+                    "command": null,
+                    "commandName": "Left",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 18
+                },
+                {
+                    "command": null,
+                    "commandName": "Upper left",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 19
+                },
+                {
+                    "command": null,
+                    "commandName": "Small knob",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 2,
+                    "configInfo2": 1,
+                    "configInfo3": 2,
+                    "configInfo4": 1,
+                    "key": 20
+                },
+                {
+                    "command": null,
+                    "commandName": "Large knob",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 2,
+                    "configInfo2": 2,
+                    "configInfo3": 2,
+                    "configInfo4": 2,
+                    "key": 21
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                            "→|124:0"
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "←|123:0"
+                        ]
+                    },
+                    "commandName": "Previous Frame",
+                    "commandName2": "Next Frame",
+                    "commandType": 0,
+                    "configInfo1": 2,
+                    "configInfo2": 2,
+                    "configInfo3": 2,
+                    "configInfo4": 2,
+                    "key": 22
+                },
+                {
+                    "command": null,
+                    "commandName": "A button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 23
+                },
+                {
+                    "command": null,
+                    "commandName": "D button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 24
+                },
+                {
+                    "command": null,
+                    "commandName": "C button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 25
+                },
+                {
+                    "command": null,
+                    "commandName": "B button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 26
+                },
+                {
+                    "command": null,
+                    "commandName": "Joystick OK button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 27
+                },
+                {
+                    "command": null,
+                    "commandName": "",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 28
+                },
+                {
+                    "command": null,
+                    "commandName": "",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 29
+                }
+            ],
+            "shake": 2,
+            "themeName": "Object M"
+        },
+        {
+            "key": 26,
+            "keyMappings": [
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Shift"
+                        ]
+                    },
+                    "commandName": "Shift",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 0
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Control"
+                        ]
+                    },
+                    "commandName": "Ctrl",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 1
+                },
+                {
+                    "command": null,
+                    "commandName": "Left Btn 3",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 2
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Option"
+                        ]
+                    },
+                    "commandName": "Alt",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 3
+                },
+                {
+                    "command": null,
+                    "commandName": "Right Btn 1",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 4
+                },
+                {
+                    "command": null,
+                    "commandName": "Right Btn 2",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 5
+                },
+                {
+                    "command": null,
+                    "commandName": "Right Btn 3",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 6
+                },
+                {
+                    "command": null,
+                    "commandName": "Right Btn 4",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 7
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "R|15:0"
+                        ]
+                    },
+                    "commandName": "Rotate",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 8
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Shift",
+                            "S|1:0"
+                        ]
+                    },
+                    "commandName": "Snap Pie",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 9
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "S|1:0"
+                        ]
+                    },
+                    "commandName": "Scale",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 10
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "G|5:0"
+                        ]
+                    },
+                    "commandName": "Move",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 11
+                },
+                {
+                    "command": null,
+                    "commandName": "Up",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 12
+                },
+                {
+                    "command": null,
+                    "commandName": "Upper right",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 13
+                },
+                {
+                    "command": null,
+                    "commandName": "Right",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 14
+                },
+                {
+                    "command": null,
+                    "commandName": "Lower right",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 15
+                },
+                {
+                    "command": null,
+                    "commandName": "Down",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 16
+                },
+                {
+                    "command": null,
+                    "commandName": "Lower left",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 17
+                },
+                {
+                    "command": null,
+                    "commandName": "Left",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 18
+                },
+                {
+                    "command": null,
+                    "commandName": "Upper left",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 19
+                },
+                {
+                    "command": null,
+                    "commandName": "Small knob",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 2,
+                    "configInfo2": 1,
+                    "configInfo3": 2,
+                    "configInfo4": 1,
+                    "key": 20
+                },
+                {
+                    "command": null,
+                    "commandName": "Large knob",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 2,
+                    "configInfo2": 2,
+                    "configInfo3": 2,
+                    "configInfo4": 2,
+                    "key": 21
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                            "→|124:0"
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "←|123:0"
+                        ]
+                    },
+                    "commandName": "Previous Frame",
+                    "commandName2": "Next Frame",
+                    "commandType": 0,
+                    "configInfo1": 2,
+                    "configInfo2": 2,
+                    "configInfo3": 2,
+                    "configInfo4": 2,
+                    "key": 22
+                },
+                {
+                    "command": null,
+                    "commandName": "A button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 23
+                },
+                {
+                    "command": null,
+                    "commandName": "D button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 24
+                },
+                {
+                    "command": null,
+                    "commandName": "C button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 25
+                },
+                {
+                    "command": null,
+                    "commandName": "B button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 26
+                },
+                {
+                    "command": null,
+                    "commandName": "Joystick OK button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 27
+                },
+                {
+                    "command": null,
+                    "commandName": "",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 28
+                },
+                {
+                    "command": null,
+                    "commandName": "",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 29
+                }
+            ],
+            "shake": 2,
+            "themeName": "Edit M"
+        },
+        {
+            "key": 25,
+            "keyMappings": [
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Shift"
+                        ]
+                    },
+                    "commandName": "Shift",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 0
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Control"
+                        ]
+                    },
+                    "commandName": "Ctrl",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 1
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Control",
+                            "C|8:0"
+                        ]
+                    },
+                    "commandName": "Copy",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 2
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Option"
+                        ]
+                    },
+                    "commandName": "Alt",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 3
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Num .|65:0"
+                        ]
+                    },
+                    "commandName": "Frame Select",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 4
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "⌦|117:0"
+                        ]
+                    },
+                    "commandName": "Delete",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 5
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Control",
+                            "V|9:0"
+                        ]
+                    },
+                    "commandName": "Paste",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 6
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Z|6:0"
+                        ]
+                    },
+                    "commandName": "Z",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 7
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Control",
+                            "F|3:0"
+                        ]
+                    },
+                    "commandName": "Soft Size",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 8
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Shift",
+                            "F|3:0"
+                        ]
+                    },
+                    "commandName": "Brush Size",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 9
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "F|3:0"
+                        ]
+                    },
+                    "commandName": "Size",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 10
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "Control",
+                            "Tab|48:0"
+                        ]
+                    },
+                    "commandName": "Mode Pie",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 11
+                },
+                {
+                    "command": null,
+                    "commandName": "Up",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 12
+                },
+                {
+                    "command": null,
+                    "commandName": "Upper right",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 13
+                },
+                {
+                    "command": null,
+                    "commandName": "Right",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 14
+                },
+                {
+                    "command": null,
+                    "commandName": "Lower right",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 15
+                },
+                {
+                    "command": null,
+                    "commandName": "Down",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 16
+                },
+                {
+                    "command": null,
+                    "commandName": "Lower left",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 17
+                },
+                {
+                    "command": null,
+                    "commandName": "Left",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 18
+                },
+                {
+                    "command": null,
+                    "commandName": "Upper left",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 19
+                },
+                {
+                    "command": null,
+                    "commandName": "Small knob",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 2,
+                    "configInfo2": 1,
+                    "configInfo3": 2,
+                    "configInfo4": 1,
+                    "key": 20
+                },
+                {
+                    "command": null,
+                    "commandName": "Large knob",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 2,
+                    "configInfo2": 2,
+                    "configInfo3": 2,
+                    "configInfo4": 2,
+                    "key": 21
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                            "]|30:0"
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "[|33:0"
+                        ]
+                    },
+                    "commandName": "Brush Smaller",
+                    "commandName2": "Brush Bigger",
+                    "commandType": 0,
+                    "configInfo1": 2,
+                    "configInfo2": 2,
+                    "configInfo3": 2,
+                    "configInfo4": 2,
+                    "key": 22
+                },
+                {
+                    "command": null,
+                    "commandName": "A button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 23
+                },
+                {
+                    "command": null,
+                    "commandName": "D button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 24
+                },
+                {
+                    "command": null,
+                    "commandName": "C button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 25
+                },
+                {
+                    "command": null,
+                    "commandName": "B button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 26
+                },
+                {
+                    "command": null,
+                    "commandName": "Joystick OK button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 27
+                },
+                {
+                    "command": null,
+                    "commandName": "",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 28
+                },
+                {
+                    "command": null,
+                    "commandName": "",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 29
+                }
+            ],
+            "shake": 2,
+            "themeName": "Sculpt M"
+        },
+        {
+            "key": 24,
+            "keyMappings": [
+                {
+                    "command": null,
+                    "commandName": "Left Btn 1",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 0
+                },
+                {
+                    "command": null,
+                    "commandName": "Left Btn 2",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 1
+                },
+                {
+                    "command": null,
+                    "commandName": "Left Btn 3",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 2
+                },
+                {
+                    "command": null,
+                    "commandName": "Left Btn 4",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 3
+                },
+                {
+                    "command": null,
+                    "commandName": "Right Btn 1",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 4
+                },
+                {
+                    "command": null,
+                    "commandName": "Right Btn 2",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 5
+                },
+                {
+                    "command": null,
+                    "commandName": "Right Btn 3",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 6
+                },
+                {
+                    "command": null,
+                    "commandName": "Right Btn 4",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 7
+                },
+                {
+                    "command": null,
+                    "commandName": "Cross Up",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 8
+                },
+                {
+                    "command": null,
+                    "commandName": "Cross Down",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 9
+                },
+                {
+                    "command": null,
+                    "commandName": "Cross Left",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 10
+                },
+                {
+                    "command": null,
+                    "commandName": "Cross Right",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 11
+                },
+                {
+                    "command": null,
+                    "commandName": "Up",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 12
+                },
+                {
+                    "command": null,
+                    "commandName": "Upper right",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 13
+                },
+                {
+                    "command": null,
+                    "commandName": "Right",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 14
+                },
+                {
+                    "command": null,
+                    "commandName": "Lower right",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 15
+                },
+                {
+                    "command": null,
+                    "commandName": "Down",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 16
+                },
+                {
+                    "command": null,
+                    "commandName": "Lower left",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 17
+                },
+                {
+                    "command": null,
+                    "commandName": "Left",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 18
+                },
+                {
+                    "command": null,
+                    "commandName": "Upper left",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 19
+                },
+                {
+                    "command": null,
+                    "commandName": "Small knob",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 2,
+                    "configInfo2": 1,
+                    "configInfo3": 2,
+                    "configInfo4": 1,
+                    "key": 20
+                },
+                {
+                    "command": null,
+                    "commandName": "Large knob",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 2,
+                    "configInfo2": 2,
+                    "configInfo3": 2,
+                    "configInfo4": 2,
+                    "key": 21
+                },
+                {
+                    "command": {
+                        "actionAppends": [
+                            "→|124:0"
+                        ],
+                        "actionType": 0,
+                        "actions": [
+                            "←|123:0"
+                        ]
+                    },
+                    "commandName": "Previous Frame",
+                    "commandName2": "Next Frame",
+                    "commandType": 0,
+                    "configInfo1": 2,
+                    "configInfo2": 2,
+                    "configInfo3": 2,
+                    "configInfo4": 2,
+                    "key": 22
+                },
+                {
+                    "command": null,
+                    "commandName": "A button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 23
+                },
+                {
+                    "command": null,
+                    "commandName": "D button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 24
+                },
+                {
+                    "command": null,
+                    "commandName": "C button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 25
+                },
+                {
+                    "command": null,
+                    "commandName": "B button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 1,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 26
+                },
+                {
+                    "command": null,
+                    "commandName": "Joystick OK button",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 27
+                },
+                {
+                    "command": null,
+                    "commandName": "",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 28
+                },
+                {
+                    "command": null,
+                    "commandName": "",
+                    "commandName2": "",
+                    "commandType": 0,
+                    "configInfo1": 0,
+                    "configInfo2": 0,
+                    "configInfo3": 0,
+                    "configInfo4": 0,
+                    "key": 29
+                }
+            ],
+            "shake": 2,
+            "themeName": "Texture M"
+        }
+    ]
+}
