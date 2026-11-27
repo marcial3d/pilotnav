@@ -262,6 +262,7 @@ PilotNav is free. If it helps your work, you can support its development with a
 donation through [PayPal](https://paypal.me/marcial3d) (or the **Sponsor**
 button on GitHub). More tools at [marcial3d.com](https://marcial3d.com).
 Questions and bug reports:
+[GitHub Issues](https://github.com/marcial3d/pilotnav/issues) or
 pilotnav@marcial3d.com.
 
 ## License
@@ -386,4 +387,5 @@ Proyecto comunitario independiente, sin relación con XPPen, Blender ni
 donación por [PayPal](https://paypal.me/marcial3d) (o el botón **Sponsor** en
 GitHub). Más herramientas en [marcial3d.com](https://marcial3d.com). Preguntas y
 reportes de errores:
+[GitHub Issues](https://github.com/marcial3d/pilotnav/issues) o
 pilotnav@marcial3d.com.
