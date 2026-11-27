@@ -5,7 +5,7 @@ version = "0.9.1"
 name = "PilotNav"
 tagline = "Smooth analog 3D navigation with the XPPen Pilot Pro joystick"
 maintainer = "Marcial3D <pilotnav@marcial3d.com>"
-website = "https://marcial3d.com"
+website = "https://radar.marcial3d.com/pilotnav/"
 type = "add-on"
 tags = ["3D View", "User Interface"]
 

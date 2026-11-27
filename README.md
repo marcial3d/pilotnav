@@ -4,7 +4,7 @@
 *Navegación 3D analógica y suave en Blender con el joystick del XPPen Pilot Pro.* ([Español abajo](#español).)
 
 > Version 0.9.1 · Blender 4.2 or later · Windows 64-bit and macOS (beta) ·
-> USB or Bluetooth · works alongside XPPen's PilotController. By [Marcial3D](https://marcial3d.com).
+> USB or Bluetooth · works alongside XPPen's PilotController. By [Marcial3D](https://radar.marcial3d.com/pilotnav/).
 
 ## What it does
 
@@ -14,38 +14,69 @@ direction, except in DaVinci Resolve. PilotNav reads the continuous signal and
 uses it for proportional orbit, pan and zoom in Blender's 3D viewport, the way a
 3D mouse works: a small push moves the view slowly, a full push moves it fast.
 
+## Download
+
+PilotNav comes in two pieces. Download both for your computer from the
+[latest release](https://github.com/marcial3d/pilotnav/releases/latest):
+
+| Computer | 1. Blender add-on (.zip) | 2. PilotController theme (.json) |
+|---|---|---|
+| Windows (64-bit) | `pilotnav-0.9.1-windows.zip` | `Blender-PilotNav.json` |
+| Mac | `pilotnav-0.9.1-macos.zip` | `Blender-PilotNav-Mac.json` |
+
+Each add-on works in Blender 4.2 to 5.x. The Mac one is for Apple Silicon (M1 or
+later) and Intel Macs from 2016 on (Blender 4 needs at least an Intel Skylake GPU
+on macOS; Blender 5 runs on Apple Silicon only).
+
 ## Install
 
-1. Download the zip for your computer. Each one works in Blender 4.2 to 5.x:
-   - Windows (64-bit): `pilotnav-0.9.1-windows.zip`
-   - Mac: `pilotnav-0.9.1-macos.zip`, for Apple Silicon (M1 or later) and Intel
-     Macs from 2016 on (Blender 4 needs at least an Intel Skylake GPU on macOS;
-     Blender 5 runs on Apple Silicon only)
-2. In Blender: *Edit → Preferences → Add-ons → ▾ (top right) → Install from Disk…*
-   and pick the zip. Nothing else needs installing: the extension carries its
-   own libraries.
-3. Connect the Pilot Pro by USB-C or Bluetooth. In the 3D View
-   press **N** and open the **PilotNav** tab. It should say *Pilot Pro · USB* or
-   *· Bluetooth*. On macOS, the first time you use Bluetooth macOS asks
-   *"PilotNav would like to use Bluetooth"*: choose **Allow**. If you said no,
-   turn PilotNav on in *System Settings → Privacy & Security → Bluetooth*. If
-   Blender asks for *Input Monitoring* permission, allow it there too.
-4. In PilotController, use the PilotNav Blender preset (see
-   [PilotController preset](#pilotcontroller-preset)), so both programs don't react
-   to the same controls.
+**Step 1: the add-on in Blender.** *Edit → Preferences → Add-ons → ▾ (top right)
+→ Install from Disk…* and pick the zip. Nothing else needs installing: the
+add-on carries its own libraries. Connect the Pilot Pro by USB-C or Bluetooth.
+In the 3D View press **N** and open the **PilotNav** tab. It should say
+*Pilot Pro · USB* or *· Bluetooth*. On macOS, the first time you use Bluetooth
+macOS asks *"PilotNav would like to use Bluetooth"*: choose **Allow**. If you
+said no, turn PilotNav on in *System Settings → Privacy & Security → Bluetooth*.
+If Blender asks for *Input Monitoring* permission, allow it there too.
 
-## Controls
+**Step 2: the theme in PilotController.** Import the `.json` theme in
+PilotController. It leaves the joystick and knobs to PilotNav, so both programs
+don't react to the same controls, and sets up the big dial and the D-pad (see
+[PilotController theme](#pilotcontroller-theme)).
 
-| Control | Action |
-|---|---|
-| Joystick | Orbit |
-| Hold the joystick's OK button + joystick | Pan (like Pilot Run in DaVinci Resolve); letting go returns to the mode you were in |
-| Large knob | Zoom, eased in smoothly (clockwise zooms in) |
-| Small knob | Roll |
-| Click the small knob | Show/hide the sidebar, like N |
-| Press the whole joystick | Switch Object / Camera navigation style |
-| Double-click theme button A / B / C / D | Object / Edit / Sculpt / Texture Paint mode, while PilotController switches its sub-theme on the same double click |
-| Big dial | Set by the PilotController preset: frames, or brush size in Sculpt |
+## Everything the Pilot Pro does with PilotNav
+
+Every control on the Pilot Pro has a job in Blender. One hand on the Pilot Pro
+moves the view; the other keeps working with the mouse or pen.
+
+| Function | Control | What it does |
+|---|---|---|
+| **Orbit** | Joystick | Push and the view turns around what you are looking at, as fast as you push: a light touch to fine-tune, a full push to swing around. |
+| **Pan** | Hold OK + joystick | Hold OK and push to pan the view, like Pilot Run in DaVinci Resolve. Let go and you are back to orbiting. |
+| **Zoom** | Large knob | Zoom in and out smoothly and continuously; clockwise zooms in. |
+| **Roll and sidebar** | Small knob | Turn it to tilt the view (roll). A click shows or hides the sidebar, like `N`. |
+| **Object or Camera** | Press the joystick | Switch between holding the scene (the 3D mouse standard) and moving like a camera, with a single press. |
+| **Blender modes** | Double-click A · B · C · D | Object, Edit, Sculpt or Texture Paint instantly, and PilotController switches its sub-theme for that mode too. |
+| **Walk and fly** | Joystick in Walk / Fly | Forward, back and sideways with the joystick; the large knob goes up and down, the small one changes speed. Look around with the mouse or pen. |
+| **Frames and brush** | Big dial (theme) | With the PilotController theme it steps frames back and forth, and in Sculpt it changes the brush size. |
+| **Move, rotate, scale** | D-pad (theme) | With the theme, the D-pad works like the keyboard: up `R`, left `S`, right `G` and down the Snap menu. |
+
+### And a bit more
+
+- **Camera recording:** arm Rec, fly through the scene, and PilotNav keys the
+  camera on every frame. Blender's Walk/Fly can't do that alone.
+- **Tune the feel:** dead zone, response curve, smoothing, speeds, knob swap,
+  axis inversion, button assignment and navigation FPS.
+- **Battery and connection:** the panel shows whether the Pilot Pro is on USB or
+  Bluetooth and its battery, with a warning at 15%.
+- **No menus in the way:** on Windows, PilotNav hides PilotController's OK menu
+  while Blender is in front.
+- **Only in Blender:** PilotNav only acts while Blender is in front. In other
+  programs the Pilot Pro keeps working as usual with PilotController.
+- **Try it without hardware:** the *Simulated* input plays a demo motion so you
+  can feel how it works before plugging anything in.
+
+## Details
 
 **Object** style (default) follows the 3D mouse standard: you hold the scene,
 so it moves the way you push. **Camera** style reverses everything at once.
@@ -112,41 +143,42 @@ Add-ons → PilotNav*.
 **Hot GPU?** Lower *Navigation FPS* from 60 to 30. The view moves at the same
 speed, in fewer steps.
 
-## PilotController preset
+## PilotController theme
 
 PilotController and PilotNav read the Pilot Pro at the same time, so the Blender
-preset in PilotController must leave the joystick and the small and large knobs
-empty, the way XPPen's own DaVinci Resolve preset does in its "Color" theme.
-`presets/make_blender_preset.py` converts an existing preset; it never changes
-the input file:
+theme in PilotController must leave the joystick and the small and large knobs
+empty, the way XPPen's own DaVinci Resolve theme does in its "Color" sub-theme.
+The release carries the ready-made themes (`Blender-PilotNav.json` for Windows,
+`Blender-PilotNav-Mac.json` for Mac). To build your own from another theme,
+`presets/make_blender_preset.py` converts it; it never changes the input file:
 
 ```
 python presets/make_blender_preset.py "3. Blender.json" "Blender (PilotNav).json" "Blender (PilotNav)" --lang en
 ```
 
-`presets/Blender (PilotNav).json` is the ready-made English preset. PilotController
-names an imported preset after its file name.
+`presets/Blender (PilotNav).json` is the ready-made English theme. PilotController
+names an imported theme after its file name.
 
-It empties those controls in every theme, moves whatever was on the joystick
+It empties those controls in every sub-theme, moves whatever was on the joystick
 directions to the cross buttons (and lists what they had), sets the big dial to
 step frames (or to size the brush with `[` / `]` in Sculpt themes), puts G / R / S
 on the cross buttons of the Object and Edit themes the way they sit on the
 keyboard (up R, left S, right G, down the Snap pie), and renames
-the fourth theme to "Texture M". PilotController matches presets to programs by
+the fourth sub-theme to "Texture M". PilotController matches themes to programs by
 the full path of `blender.exe` (a bare `blender.exe` matches nothing; tested
 with PilotController 1.0.66): use `--binding` for another Blender version or
 install folder, or change it in PilotController after importing. PilotController ignores the
-preset's menu setting on import.
+theme's menu setting on import.
 
 ### macOS (beta)
 
 `presets/Blender (PilotNav) Mac.json` is the same theme in PilotController's
-macOS format, bound to `/Applications/Blender.app`. Like the Windows preset, it
+macOS format, bound to `/Applications/Blender.app`. Like the Windows theme, it
 leaves the joystick and both knobs to PilotNav. Use `--binding` for a Blender
 installed elsewhere. For a Mac without PilotNav, `--stepped` gives the stick and
 knobs stepped navigation with Blender's numpad keys instead: the stick orbits in
 15° steps, the large knob zooms and the small knob rolls. It is built from the
-Windows preset with:
+Windows theme with:
 
 ```
 python presets/make_mac_preset.py "Blender (PilotNav).json" "Blender (PilotNav) Mac.json"
@@ -172,7 +204,7 @@ Tested on a MacBook Air 2017 (Intel) with macOS 15 Sequoia, PilotController
 - Bluetooth from the installed macOS zip (downloaded with macOS's internet
   mark): stick, knobs, dial, buttons, theme buttons and battery.
 - All 50 headless tests, in Blender 4.5.
-- Viewport navigation and directions, the panel and every preset button, in
+- Viewport navigation and directions, the panel and every theme button, in
   Blender 3.6.
 
 That last test ran in a test copy for Blender 3.6, because Blender 4 on macOS
@@ -260,7 +292,7 @@ built first with `macos_bt/build.sh` on a Mac. Both are validated with Blender.
 
 PilotNav is free. If it helps your work, you can support its development with a
 donation through [PayPal](https://paypal.me/marcial3d) (or the **Sponsor**
-button on GitHub). More tools at [marcial3d.com](https://marcial3d.com).
+button on GitHub). More tools at [radar.marcial3d.com](https://radar.marcial3d.com/).
 Questions and bug reports:
 [GitHub Issues](https://github.com/marcial3d/pilotnav/issues) or
 pilotnav@marcial3d.com.
@@ -287,29 +319,61 @@ convierte en un «clic» por dirección (salvo en DaVinci Resolve). PilotNav usa
 señal continua para orbitar, desplazar y hacer zoom de forma proporcional, como
 un ratón 3D.
 
-**Instalación:** en Blender, *Editar → Preferencias → Complementos → ▾ → Instalar
-desde disco* y elige el zip de tu equipo, que sirve en Blender 4.2 a 5.x:
-`pilotnav-0.9.1-windows.zip` (Windows de 64 bits) o `pilotnav-0.9.1-macos.zip`
-(Mac M1 o posterior, y Mac Intel de 2016 o posterior: en macOS, Blender 4
-necesita al menos una gráfica Intel Skylake y Blender 5 solo funciona en chip M). Si macOS pide el permiso de
-*Monitorización de entrada* para Blender, actívalo en *Ajustes del Sistema →
-Privacidad y seguridad*. Conecta el Pilot Pro por USB-C (o
-Bluetooth), pulsa **N** en la vista 3D y abre la pestaña **PilotNav**. No hace
-falta instalar nada más. En PilotController usa el perfil de Blender para
-PilotNav (ver *PilotController preset* arriba).
+**Descarga:** PilotNav son dos piezas. Descarga las dos para tu equipo desde la
+[última versión](https://github.com/marcial3d/pilotnav/releases/latest):
 
-**Controles:**
+| Equipo | 1. Add-on de Blender (.zip) | 2. Tema de PilotController (.json) |
+|---|---|---|
+| Windows (64 bits) | `pilotnav-0.9.1-windows.zip` | `Blender-PilotNav.json` |
+| Mac | `pilotnav-0.9.1-macos.zip` | `Blender-PilotNav-Mac.json` |
 
-| Control | Acción |
-|---|---|
-| Joystick | Orbitar |
-| Mantener OK + joystick | Pan, como Pilot Run en DaVinci; al soltar vuelve al modo en que estabas |
-| Perilla grande | Zoom suave |
-| Perilla pequeña | Roll |
-| Clic en la perilla pequeña | Barra lateral (N) |
-| Presionar el joystick completo | Cambiar entre Objeto y Cámara |
-| Doble clic en A / B / C / D | Modo Object / Edit / Sculpt / Texture Paint, junto con el sub-tema de PilotController |
-| Dial grande | Lo define el perfil de PilotController: frames, o tamaño del pincel en Sculpt |
+Cada add-on sirve en Blender 4.2 a 5.x. El de Mac es para Mac con chip M (M1 o
+posterior) y Mac Intel de 2016 o posterior: en macOS, Blender 4 necesita al
+menos una gráfica Intel Skylake y Blender 5 solo funciona en chip M.
+
+**Instalación en dos pasos:**
+
+1. **El add-on en Blender:** *Editar → Preferencias → Complementos (Add-ons) → ▾ →
+   Instalar desde disco* y elige el zip. No hace falta instalar nada más.
+   Conecta el Pilot Pro por USB-C o Bluetooth, pulsa **N** en la vista 3D y abre
+   la pestaña **PilotNav**. Si macOS pide el permiso de *Monitorización de
+   entrada* para Blender, actívalo en *Ajustes del Sistema → Privacidad y
+   seguridad*.
+2. **El tema en PilotController:** importa el tema `.json` en PilotController.
+   Deja el joystick y las perillas a PilotNav, para que los dos programas no
+   reaccionen a los mismos controles, y configura el dial grande y la cruz.
+
+**Todo lo que hace el Pilot Pro con PilotNav.** Cada control del Pilot Pro tiene
+una función en Blender. Una mano en el Pilot Pro mueve la vista; la otra sigue
+trabajando con el ratón o el lápiz.
+
+| Función | Control | Qué hace |
+|---|---|---|
+| **Orbitar** | Joystick | Empuja y la vista gira alrededor de lo que estás mirando, tan rápido como empujas: un toque suave para ajustar, a fondo para dar la vuelta. |
+| **Desplazar (Pan)** | Mantener OK + joystick | Mantén OK y empuja para desplazar la vista, como Pilot Run en DaVinci Resolve. Al soltar vuelves a orbitar. |
+| **Zoom** | Perilla grande | Acerca y aleja de forma suave y continua; en sentido horario acerca. |
+| **Roll y barra lateral** | Perilla pequeña | Gírala para inclinar la vista (roll). Un clic muestra u oculta la barra lateral, como `N`. |
+| **Objeto o Cámara** | Presionar el joystick | Cambia entre sostener la escena (el estándar de los ratones 3D) o moverte como una cámara, con una sola pulsación. |
+| **Modos de Blender** | Doble clic en A · B · C · D | Object, Edit, Sculpt o Texture Paint al instante, y PilotController cambia también su sub-tema para ese modo. |
+| **Caminar y volar** | Joystick en Walk / Fly | Adelante, atrás y a los lados con el joystick; la perilla grande sube y baja, la pequeña cambia la velocidad. Miras con el ratón o el lápiz. |
+| **Frames y pincel** | Dial grande (tema) | Con el tema de PilotController avanza y retrocede frames, y en Sculpt cambia el tamaño del pincel. |
+| **Mover, rotar, escalar** | Cruz (tema) | Con el tema, la cruz funciona como el teclado: arriba `R`, izquierda `S`, derecha `G` y abajo el menú Snap. |
+
+**Y un poco más:**
+
+- **Grabación de cámara:** activa Rec, vuela por la escena y PilotNav pone
+  keyframes a la cámara en cada frame. El Walk/Fly de Blender no lo hace solo.
+- **Ajusta la sensación:** zona muerta, curva de respuesta, suavizado,
+  velocidades, intercambio de perillas, inversión de ejes, asignación de botones
+  y FPS de navegación.
+- **Batería y conexión:** el panel muestra si el Pilot Pro está por USB o
+  Bluetooth y su batería, con aviso al 15%.
+- **Sin menús que estorben:** en Windows, PilotNav oculta el menú de OK de
+  PilotController mientras Blender está al frente.
+- **Solo en Blender:** PilotNav actúa solo con Blender al frente. En los demás
+  programas el Pilot Pro sigue funcionando como siempre con PilotController.
+- **Pruébalo sin el dispositivo:** la entrada *Simulated* reproduce un movimiento
+  de demostración para que sientas cómo funciona antes de conectar nada.
 
 PilotNav solo actúa con Blender al frente. Con varios visores 3D mueve el que
 está bajo el ratón (en Windows; en macOS, el último que moviste o el más grande), y con *Lock Camera to View* activo mueve la cámara.
@@ -349,7 +413,7 @@ plegado con la asignación de botones (*Assign*: haz clic y presiona el botón d
 Pilot Pro), *Navigation FPS* (bájalo a 30 si la GPU se calienta), sensibilidad,
 velocidades e inversión de ejes.
 
-**Perfil de PilotController:** el convertidor deja la cruz de Object y Edit
+**Tema de PilotController:** el convertidor deja la cruz de Object y Edit
 como el teclado: arriba R, izquierda S, derecha G y abajo el menú Snap (Shift+S).
 
 **macOS (beta):** PilotNav funciona en Mac por cable USB o por Bluetooth. La
@@ -360,13 +424,13 @@ de Bluetooth propio, así que el zip de Mac trae una pequeña pieza,
 `macos/PilotNav.app`, que PilotNav abre y cierra solo: lee el Pilot Pro por
 Bluetooth y le pasa los datos a PilotNav dentro del mismo equipo. No hay que
 instalar nada más. El ocultado del menú de OK es solo para Windows: en Mac el
-menú de PilotController aparece con cada toque corto en OK. Usa el perfil
-`presets/Blender (PilotNav) Mac.json`, que, como en Windows, deja el joystick y
+menú de PilotController aparece con cada toque corto en OK. Usa el tema
+`Blender-PilotNav-Mac.json`, que, como en Windows, deja el joystick y
 las perillas a PilotNav. PilotController para Mac 1.1.0 necesita macOS 13
 Ventura o superior; en macOS 11 o 12 usa PilotController 1.0.66 para Mac. Se probó en un MacBook Air 2017 (Intel) con macOS 15
 Sequoia y PilotController 1.1.0: lectura del Pilot Pro por USB y por Bluetooth
 (desde el zip instalado), convivencia con PilotController, las 50 pruebas en Blender 4.5, y la navegación, las
-direcciones, el panel y todos los botones del perfil en Blender 3.6 (Blender 4
+direcciones, el panel y todos los botones del tema en Blender 3.6 (Blender 4
 no abre en ese Mac: su gráfica Broadwell es anterior a Skylake). Walk y Fly
 no se comprobaron en esa copia de prueba. El zip de Mac aún no
 se ha ejecutado en un Mac con chip M: tus comentarios son bienvenidos.
@@ -385,7 +449,7 @@ Proyecto comunitario independiente, sin relación con XPPen, Blender ni
 
 **Apoyo:** PilotNav es gratis. Si te sirve, puedes apoyar su desarrollo con una
 donación por [PayPal](https://paypal.me/marcial3d) (o el botón **Sponsor** en
-GitHub). Más herramientas en [marcial3d.com](https://marcial3d.com). Preguntas y
+GitHub). Más herramientas en [radar.marcial3d.com](https://radar.marcial3d.com/). Preguntas y
 reportes de errores:
 [GitHub Issues](https://github.com/marcial3d/pilotnav/issues) o
 pilotnav@marcial3d.com.
