@@ -1,0 +1,64 @@
+name: Bug report / Reporte de error
+description: Something doesn't work as expected. / Algo no funciona como debería.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report! You can write in English or Spanish.
+        ¡Gracias por el reporte! Puedes escribir en inglés o en español.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / ¿Qué pasó?
+      description: What you did, what you expected and what happened instead. / Qué hiciste, qué esperabas y qué pasó.
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: System / Sistema
+      options:
+        - Windows
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+    validations:
+      required: true
+  - type: input
+    id: os_version
+    attributes:
+      label: System version / Versión del sistema
+      placeholder: Windows 11 24H2, macOS 15.3…
+  - type: input
+    id: blender
+    attributes:
+      label: Blender version / Versión de Blender
+      placeholder: "4.5.3"
+    validations:
+      required: true
+  - type: input
+    id: pilotnav
+    attributes:
+      label: PilotNav version / Versión de PilotNav
+      placeholder: "0.9.1"
+    validations:
+      required: true
+  - type: input
+    id: pilotcontroller
+    attributes:
+      label: PilotController version / Versión de PilotController
+      placeholder: "1.1.0"
+  - type: dropdown
+    id: link
+    attributes:
+      label: Connection / Conexión
+      options:
+        - USB
+        - Bluetooth
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or Blender console messages / Capturas o mensajes de la consola de Blender
+      description: Optional. / Opcional.

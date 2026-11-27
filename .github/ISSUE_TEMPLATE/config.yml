@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Email / Correo
+    url: mailto:pilotnav@marcial3d.com
+    about: Questions that are not bug reports. / Preguntas que no son reportes de error.
