@@ -5,7 +5,7 @@
 Runs Blender's own `extension build`, then makes one zip per system from it:
 
 - pilotnav-<version>-windows.zip: Windows 64-bit, with the hidapi wheels for
-  Blender 4.2-4.5 and 5.x and the Bluetooth (winrt) libraries.
+  Blender 4.2-4.5 and 5.0-5.3 and the Bluetooth (winrt) libraries.
 - pilotnav-<version>-macos.zip: every Mac, Intel and Apple Silicon. It carries
   the hidapi wheels for both chips (Blender installs only the ones that fit the
   Mac) and the Bluetooth helper macos/PilotNav.app, which is one universal
