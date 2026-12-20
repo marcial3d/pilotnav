@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
 
 id = "pilotnav"
-version = "0.9.1"
+version = "0.9.2"
 name = "PilotNav"
 tagline = "Smooth analog 3D navigation with the XPPen Pilot Pro joystick"
 maintainer = "Marcial3D <pilotnav@marcial3d.com>"

@@ -3,7 +3,7 @@
 **Smooth, analog 3D navigation in Blender with the XPPen Pilot Pro joystick.**
 *Navegación 3D analógica y suave en Blender con el joystick del XPPen Pilot Pro.* ([Español abajo](#español).)
 
-> Version 0.9.1 · Blender 4.2 to 5.3 · Windows 64-bit and macOS (beta) ·
+> Version 0.9.2 · Blender 4.2 to 5.3 · Windows 64-bit and macOS (beta) ·
 > USB or Bluetooth · works alongside XPPen's PilotController. By [Marcial3D](https://radar.marcial3d.com/pilotnav/).
 
 ## What it does
@@ -21,8 +21,8 @@ PilotNav comes in two pieces. Download both for your computer from the
 
 | Computer | 1. Blender add-on (.zip) | 2. PilotController theme (.json) |
 |---|---|---|
-| Windows (64-bit) | `pilotnav-0.9.1-windows.zip` | `Blender-PilotNav.json` |
-| Mac | `pilotnav-0.9.1-macos.zip` | `Blender-PilotNav-Mac.json` |
+| Windows (64-bit) | `pilotnav-0.9.2-windows.zip` | `Blender-PilotNav.json` |
+| Mac | `pilotnav-0.9.2-macos.zip` | `Blender-PilotNav-Mac.json` |
 
 Each add-on works in Blender 4.2 to 5.3. The Mac one is for Apple Silicon (M1 or
 later) and Intel Macs from 2016 on (Blender 4 needs at least an Intel Skylake GPU
@@ -311,7 +311,7 @@ their owners.
 ## Español
 
 **Navegación 3D analógica y suave en Blender con el joystick del XPPen Pilot Pro.**
-Versión 0.9.1 · Blender 4.2 a 5.3 · Windows 64 bits y macOS (beta) · USB o
+Versión 0.9.2 · Blender 4.2 a 5.3 · Windows 64 bits y macOS (beta) · USB o
 Bluetooth · funciona junto con PilotController de XPPen.
 
 **¿Qué hace?** El joystick del Pilot Pro es analógico, pero PilotController lo
@@ -324,8 +324,8 @@ un ratón 3D.
 
 | Equipo | 1. Add-on de Blender (.zip) | 2. Tema de PilotController (.json) |
 |---|---|---|
-| Windows (64 bits) | `pilotnav-0.9.1-windows.zip` | `Blender-PilotNav.json` |
-| Mac | `pilotnav-0.9.1-macos.zip` | `Blender-PilotNav-Mac.json` |
+| Windows (64 bits) | `pilotnav-0.9.2-windows.zip` | `Blender-PilotNav.json` |
+| Mac | `pilotnav-0.9.2-macos.zip` | `Blender-PilotNav-Mac.json` |
 
 Cada add-on sirve en Blender 4.2 a 5.3. El de Mac es para Mac con chip M (M1 o
 posterior) y Mac Intel de 2016 o posterior: en macOS, Blender 4 necesita al

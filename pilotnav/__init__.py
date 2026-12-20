@@ -1185,7 +1185,8 @@ def register():
                     "or playback reaches the end. No need for Auto Keying",
         default=False,
     )
-    bpy.app.timers.register(_autostart, first_interval=0.5)
+    # persistent: opening a .blend at startup would drop the timer.
+    bpy.app.timers.register(_autostart, first_interval=0.5, persistent=True)
 
 
 def unregister():
